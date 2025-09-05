@@ -1,0 +1,5 @@
+*{box-sizing:border-box}
+body{background:#0e1117;color:#e6edf3}
+input,button{background:#161b22;border:1px solid #30363d;color:#e6edf3;padding:8px 10px;border-radius:8px}
+button{cursor:pointer}
+button:hover{border-color:#58a6ff}
